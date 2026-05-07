@@ -1,6 +1,6 @@
 # code-review-skill
 
-Java 专项 Code Review 技能，基于多子代理并行架构，对 Java 项目做系统性代码审查。适用于 Spring Boot、Spring XML、MyBatis、JPA 等各类技术栈，自动识别项目类型并按实际栈调整审查侧重点。
+Java 专项 Code Review 技能，基于多子代理并行架构，对 Java 项目做系统性代码审查。适用于 Spring Boot、Spring XML、MyBatis、JPA 等各类技术栈，自动识别项目的类型并按实际栈调整审查侧重点。
 
 ## 功能
 
